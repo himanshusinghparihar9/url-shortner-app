@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indra</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head><body>
+  <header>
+    <h1>Indra</h1>
+    <p class="tagline">Pain is Temporary.</p>
+  </header>  <!-- Login system (no password) -->  <section id="login">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <select id="program">
+        <option value="beginner">Beginner Gym Plan</option>
+        <option value="powerlifting">Indra Powerlifting Intro Plan</option>
+        <option value="diet">Muscle Gain Diet Plan</option>
+      </select>
+      <button type="submit">Enter</button>
+    </form>
+  </section>  <!-- Wallet System -->  <section id="wallet">
+    <h2>Your Wallet</h2>
+    <p>Balance: ₹<span id="balance">0</span></p>
+    <button onclick="addFunds(199)">Add ₹199</button>
+    <button onclick="buyProgram('beginner')">Buy Beginner Gym Plan</button>
+    <button onclick="buyProgram('powerlifting')">Buy Powerlifting Plan</button>
+    <button onclick="buyProgram('diet')">Buy Diet Plan</button>
+  </section>  <!-- Progress Tracker -->  <section id="progress">
+    <h2>Progress Tracker</h2>
+    <canvas id="progressChart" width="400" height="200"></canvas>
+  </section>  <!-- Unseen Tips -->  <section id="unseenTips" style="display:none;">
+    <h2>Unseen Tips</h2>
+    <ul>
+      <li>Tip 1: Lift heavy, recover harder.</li>
+      <li>Tip 2: Stop ego lifting, chase volume and form.</li>
+      <li>Tip 3: Most strength is built through submax training.</li>
+    </ul>
+  </section>  <!-- Comparison Leaderboard -->  <section id="leaderboard">
+    <h2>Compare Progress</h2>
+    <p>View how you rank among other Indra lifters</p>
+    <ul id="rankings"></ul>
+  </section>  <!-- Calorie & Macro Calculator -->  <section id="calculator">
+    <h2>Calorie & Macro Calculator</h2>
+    <input type="number" id="weight" placeholder="Weight (kg)" />
+    <input type="number" id="height" placeholder="Height (cm)" />
+    <select id="goal">
+      <option value="cut">Cutting</option>
+      <option value="bulk">Bulking</option>
+    </select>
+    <button onclick="calculateMacros()">Calculate</button>
+    <div id="macroResults"></div>
+  </section>  <!-- Tier Badge -->  <section id="badges">
+    <h2>Your Lifter Tier</h2>
+    <input type="number" id="squat" placeholder="Squat (kg)" />
+    <input type="number" id="bench" placeholder="Bench (kg)" />
+    <input type="number" id="deadlift" placeholder="Deadlift (kg)" />
+    <button onclick="calculateTier()">Check Tier</button>
+    <p id="tierResult"></p>
+  </section>  <footer>
+    <p>Contact: <a href="https://instagram.com/indra._irl" target="_blank">@indra._irl</a></p>
+  </footer>  <script src="script.js"></script></body></html>
